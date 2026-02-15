@@ -1,0 +1,6 @@
+langchain
+openai
+chromadb
+ragas
+datasets
+pytest
